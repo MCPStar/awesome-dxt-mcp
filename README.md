@@ -92,8 +92,12 @@ dxt validate
 
 ### 📂 Current Status
 - **Official Examples**: 3 reference implementations by Anthropic
-- **Community Extensions**: *Looking for contributions!*
+- **Community Extensions**: 1 listed below
 - **In Development**: Several projects in progress
+
+| Extension | Description | Platform | Language | Status |
+| --- | --- | --- | --- | --- |
+| [Vodka GTA](https://github.com/lpm-ai/vodkagta-mcp) | Check GPU compatibility against VODKA rules and calculate 1% low FPS and hitch counts from frame times. | MCPB-compatible desktop clients | JavaScript | 🔬 Experimental |
 
 ### 🔍 Extension Categories
 
